@@ -31,3 +31,10 @@ math:
 - round(num, dec) - rounds to 3 decimal digits
 - M_PI - constant for pi
 
+functions:
+
+    function foo(args){
+        return result; // optional
+    }
+
+
