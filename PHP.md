@@ -1,0 +1,33 @@
+# PHP Notes:
+include in HTML:
+- <?php ... ?>
+
+vars: $varname
+
+array opers:
+- create: array()
+- length: count(arr)
+- delete: unset(arr, index)
+- set/replace elem: arr[index] = ...
+- append: array_push(arr, elem)
+- sort: sort(arr) <- in place
+- reverse sort: rsort(arr)
+
+output to console: print, echo
+
+string concat: with '.', e.g., $s = "ala"." ma "."Asa";
+
+foreach loop (collection $coll): foreach ($coll as $item) ($item can be any var name)
+
+string functions:
+- strlen($s)
+- substr($s, first, howmany)
+- strtoupper($str)
+- strtolower($str)
+
+math:
+- rand(from, to) <- works with integers only?
+- round(num) - rounds down to nearest int
+- round(num, dec) - rounds to 3 decimal digits
+- M_PI - constant for pi
+
