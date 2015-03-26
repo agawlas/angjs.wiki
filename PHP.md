@@ -37,4 +37,12 @@ functions:
         return result; // optional
     }
 
-
+classes:
+- class xxx{}
+- use public/private for members
+- constructor: public function __construct(...)
+- defining properties: public $yyy;
+   > referencing members: $this->yyy (no $ before yyy)
+- methods: public function foo(...)
+   > calling methods: obj->foo()
+- instantiating objects: var $x = new xxx(...);
