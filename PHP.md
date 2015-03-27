@@ -60,3 +60,4 @@ classes:
     class Square extends Shape {
       $sides = 4;
     }
+
