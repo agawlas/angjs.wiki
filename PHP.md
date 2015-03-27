@@ -55,9 +55,11 @@ classes:
    - overriding properties (can change type!):
 
     class Shape {
-    $sides = true;
+      $sides = true;
     }
     class Square extends Shape {
-    $sides = 4;
+      $sides = 4;
     }
+
+
 
