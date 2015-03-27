@@ -51,7 +51,7 @@ classes:
    - property_exists(obj, "propname") -> no $ in propname
    - method_exists(obj, "methname") -> no $ in methname
 - inheritance:
-   - class B extends A {...}
+   - `class B extends A {...}`
    - overriding properties (can change type!):
 ```
     class Shape {
@@ -61,9 +61,10 @@ classes:
         $sides = 4;
     }
 ```
-   - to prevent override: final public function Foo {}
+   - to prevent override: `final public function Foo {}`
+
 - constants:
-   - const c = "whatever"; -> no $ in name
+   - `const c = "whatever";` -> no $ in name
    - accessing - with :: (scope resolution operator): classname::constname, e.g.:
 ```
       class Ninja extends Person {
@@ -72,7 +73,7 @@ classes:
       echo Ninja::stealth;
 ```
 - static members:
-   - public static $var, or public static function foo{}
+   - `public static $var`, or `public static function foo{}`
    - accessed like constants, classname::staticname, e.g.:
 ```
     class Person {
