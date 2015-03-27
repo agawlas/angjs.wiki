@@ -54,20 +54,20 @@ classes:
    - class B extends A {...}
    - overriding properties (can change type!):
 
-    class Shape {
-        $sides = true;
-    }
-    class Square extends Shape {
-        $sides = 4;
-    }
+`    class Shape {`
+        `$sides = true;`
+    `}`
+    `class Square extends Shape {`
+        `$sides = 4;`
+    `}`
    - to prevent override: final public function Foo {}
 - constants:
    - const c = "whatever"; -> no $ in name
-   - accessing: classname::constname, e.g.:
+   - accessing - with :: (scope resolution operator): classname::constname, e.g.:
 
-      class Ninja extends Person {
-        const stealth = "MAXIMUM";
-      }
-      echo Ninja::stealth;
+`      class Ninja extends Person {`
+        `const stealth = "MAXIMUM";`
+      `}`
+      `echo Ninja::stealth;`
 
 
