@@ -53,6 +53,7 @@ classes:
 - inheritance:
    - class B extends A {...}
    - overriding properties (can change type!):
+
     class Shape {
       $sides = true;
     }
