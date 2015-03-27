@@ -93,7 +93,7 @@ associative arrays:
 - loop: 
 ```
     foreach ($arr as $key => $val){    // access to key & value
-        echo $key.'<br />;
+        echo $key.' ';
         echo $val;
     }
     foreach ($arr as $item){    // access to value only
