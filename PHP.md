@@ -61,5 +61,13 @@ classes:
         $sides = 4;
     }
    - to prevent override: final public function Foo {}
+- constants:
+   - const c = "whatever"; -> no $ in name
+   - accessing: classname::constname, e.g.:
+
+      class Ninja extends Person {
+        const stealth = "MAXIMUM";
+      }
+      echo Ninja::stealth;
 
 
