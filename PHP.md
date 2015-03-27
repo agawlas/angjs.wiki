@@ -53,13 +53,14 @@ classes:
 - inheritance:
    - class B extends A {...}
    - overriding properties (can change type!):
-
-`    class Shape {`
-        `$sides = true;`
-    `}`
-    `class Square extends Shape {`
-        `$sides = 4;`
-    `}`
+```
+    class Shape {
+        $sides = true;
+    }
+    class Square extends Shape {
+        $sides = 4;
+    }
+```
    - to prevent override: final public function Foo {}
 - constants:
    - const c = "whatever"; -> no $ in name
@@ -73,13 +74,14 @@ classes:
 - static members:
    - public static $var, or public static function foo{}
    - accessed like constants, classname::staticname, e.g.:
-`    class Person {`
-      `public static $isAlive = "Yep!"`
-      `public static function greet() {`
-        `echo "Hello there!";`
-      `}`
-    `}`
-    `echo Person::$isAlive;`
-    `Person::greet();`
-
+```
+    class Person {
+      public static $isAlive = "Yep!"
+      public static function greet() {
+        echo "Hello there!";
+      }
+    }
+    echo Person::$isAlive;
+    Person::greet();
+```
 
