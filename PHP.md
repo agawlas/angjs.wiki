@@ -47,7 +47,7 @@ classes:
    > calling methods: obj->foo()
 - instantiating objects: var $x = new xxx(...);
 - built-in functions for class checking:
-   > is_a(obj, "classname")
-   > property_exists(obj, "propname") -> no $ in propname
-   > method_exists(obj, "methname") -> no $ in methname
+   - is_a(obj, "classname")
+   - property_exists(obj, "propname") -> no $ in propname
+   - method_exists(obj, "methname") -> no $ in methname
 - inheritance: class B extends A {...}
