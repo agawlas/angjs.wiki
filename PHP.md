@@ -59,8 +59,7 @@ classes:
     }
     class Square extends Shape {
         $sides = 4;
-    }
-```
+    }```
    - to prevent override: `final public function Foo {}`
 
 - constants:
