@@ -64,13 +64,15 @@ classes:
 - constants:
    - const c = "whatever"; -> no $ in name
    - accessing - with :: (scope resolution operator): classname::constname, e.g.:
-
-`      class Ninja extends Person {`
-        `const stealth = "MAXIMUM";`
-      `}`
-      `echo Ninja::stealth;`
-- static members - accessed like constants, classname::staticname, e.g.:
-
+```
+      class Ninja extends Person {
+        const stealth = "MAXIMUM";
+      }
+      echo Ninja::stealth;
+```
+- static members:
+   - public static $var, or public static function foo{}
+   - accessed like constants, classname::staticname, e.g.:
 `    class Person {`
       `public static $isAlive = "Yep!"`
       `public static function greet() {`
