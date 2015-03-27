@@ -69,5 +69,15 @@ classes:
         `const stealth = "MAXIMUM";`
       `}`
       `echo Ninja::stealth;`
+- static members - accessed like constants, classname::staticname, e.g.:
+
+    class Person {
+      public static $isAlive = "Yep!"
+      public static function greet() {
+        echo "Hello there!";
+      }
+    }
+    echo Person::$isAlive;
+    Person::greet();
 
 
