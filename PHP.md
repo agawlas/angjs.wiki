@@ -51,7 +51,7 @@ classes:
    - property_exists(obj, "propname") -> no $ in propname
    - method_exists(obj, "methname") -> no $ in methname
 - inheritance:
-   - class B **extends **A {...}
+   - class B extends A {...}
    - overriding properties (can change type!):
 
     class Shape {
@@ -60,6 +60,6 @@ classes:
     class Square extends Shape {
         $sides = 4;
     }
-   - to prevent override: **final **public function Foo {}
+   - to prevent override: final public function Foo {}
 
 
