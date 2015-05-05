@@ -91,7 +91,7 @@ associative arrays:
 - aka "maps"
 - key-value pairs
 - to create: $arr = array('key1' => val1, 'key2' => val2, ..., 'keyN' => valN);
-- to access: $arr['key1]
+- to access: $arr['key1']
 - loop: 
 ```
     foreach ($arr as $key => $val){    // access to key & value
