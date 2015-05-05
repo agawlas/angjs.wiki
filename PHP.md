@@ -44,9 +44,9 @@ classes:
 - use public/private for members
 - constructor: public function __construct(...)
 - defining properties: public $yyy;
-   > referencing members: $this->yyy (no $ before yyy)
+<br>   > referencing members: $this->yyy (no $ before yyy)
 - methods: public function foo(...)
-   > calling methods: obj->foo()
+<br>   > calling methods: obj->foo()
 - instantiating objects: var $x = new xxx(...);
 - built-in functions for class checking:
    - is_a(obj, "classname")
