@@ -5,9 +5,7 @@ include in HTML:
 vars: $varname
 
 array opers:
-- create: array(), or []
-
-   $names = array("Alice", "Bob", "Charlie");
+- create: array(), or []<br>$names = array("Alice", "Bob", "Charlie");
 
    $names = ["Alice", "Bob", "Charlie"];
 
