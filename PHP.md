@@ -6,8 +6,11 @@ vars: $varname
 
 array opers:
 - create: array(), or []
+
    $names = array("Alice", "Bob", "Charlie");
+
    $names = ["Alice", "Bob", "Charlie"];
+
 - length: count(arr)
 - delete: unset(arr, index)
 - set/replace elem: arr[index] = ...
