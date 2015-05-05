@@ -5,10 +5,9 @@ include in HTML:
 vars: $varname
 
 array opers:
-- create: array(), or []<br>$names = array("Alice", "Bob", "Charlie");
-
-   $names = ["Alice", "Bob", "Charlie"];
-
+- create: array(), or []
+<br>$names = array("Alice", "Bob", "Charlie");
+<br>$names = ["Alice", "Bob", "Charlie"];
 - length: count(arr)
 - delete: unset(arr, index)
 - set/replace elem: arr[index] = ...
